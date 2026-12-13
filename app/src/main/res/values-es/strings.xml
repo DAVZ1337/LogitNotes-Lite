@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">LogitNotes</string>
+    <string name="search_hint">Buscar en notas…</string>
+    <string name="quick_log_hint">Captura rápida en 3s…</string>
+    <string name="new_note">Nueva nota</string>
+    <string name="new_checklist">Nueva lista</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="empty_all_title">Tu espacio tranquilo</string>
+    <string name="empty_all_subtitle">Escribe arriba para capturar una idea en segundos o pulsa + para crear una nota completa.</string>
+    <string name="empty_filter_title">Sin resultados</string>
+    <string name="empty_filter_subtitle">No hay notas que coincidan con tu búsqueda.</string>
+
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_oled">OLED Negro</string>
+
+    <string name="color_paper">Papel</string>
+    <string name="color_sage">Salvia</string>
+    <string name="color_gold">Ámbar</string>
+    <string name="color_moss">Musgo</string>
+    <string name="color_sky">Cielo</string>
+    <string name="color_clay">Arcilla</string>
+
+    <string name="action_pin">Fijar arriba</string>
+    <string name="action_unpin">Desfijar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_duplicate">Duplicar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_save_back">Guardar y volver</string>
+
+    <string name="cd_pinned">Nota fijada</string>
+    <string name="cd_note_options">Opciones de nota</string>
+    <string name="cd_close_search">Cerrar búsqueda</string>
+    <string name="cd_search_notes">Buscar notas</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="cd_save_quick">Guardar nota rápida</string>
+    <string name="cd_convert_to_text">Convertir a nota de texto</string>
+    <string name="cd_convert_to_list">Convertir a lista</string>
+    <string name="cd_remove_item">Eliminar elemento</string>
+    <string name="cd_color_selected">Color %1$s seleccionado</string>
+
+    <string name="checklist_empty_item">Elemento vacío</string>
+    <string name="checklist_more_count">+%1$d más</string>
+    <string name="checklist_item_hint">Elemento de lista…</string>
+    <string name="checklist_add_item">Añadir elemento</string>
+
+    <string name="editor_title_hint">Título</string>
+    <string name="editor_content_hint">Escribe libremente sin presiones…</string>
+    <string name="editor_edited_at">Editado: %1$s</string>
+    <string name="editor_word_singular">%1$d palabra</string>
+    <string name="editor_word_plural">%1$d palabras</string>
+    <string name="editor_saving">Guardando…</string>
+    <string name="editor_saved">Guardado</string>
+
+    <string name="settings_theme_title">Tema visual</string>
+    <string name="settings_theme_subtitle">OLED Negro apaga los píxeles para ahorrar batería en pantallas AMOLED antiguas.</string>
+    <string name="settings_order_title">Orden y almacenamiento</string>
+    <string name="settings_newest_first">Más recientes primero</string>
+    <string name="settings_newest_sub">Orden cronológico inverso</string>
+    <string name="settings_oldest_sub">Más antiguas primero</string>
+    <string name="settings_storage_count">%1$d notas guardadas</string>
+    <string name="settings_export_all">Exportar todas las notas como texto</string>
+
+    <string name="msg_quick_saved">Nota guardada al instante</string>
+    <string name="msg_note_empty">La nota está vacía</string>
+    <string name="msg_no_export_notes">No hay notas para exportar</string>
+    <string name="msg_deleted">Nota eliminada</string>
+    <string name="msg_duplicated">Nota duplicada</string>
+    <string name="share_chooser_title">Compartir nota</string>
+    <string name="share_default_title">Nota de LogitNotes</string>
+    <string name="export_header">LogitNotes — Exportación</string>
+    <string name="copy_suffix">(copia)</string>
+    <string name="copy_default">Copia</string>
+    <string name="time_today">Hoy, %1$s</string>
+    <string name="time_yesterday">Ayer, %1$s</string>
+</resources>

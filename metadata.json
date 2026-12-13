@@ -1,0 +1,6 @@
+{
+  "name": "LogitNotes",
+  "description": "App de notas rápida, ligera y optimizada para móviles antiguos con sincronización en la nube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

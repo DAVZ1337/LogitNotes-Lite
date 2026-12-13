@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">LogitNotes</string>
+    <string name="search_hint">Search notes…</string>
+    <string name="quick_log_hint">Quick capture in 3s…</string>
+    <string name="new_note">New note</string>
+    <string name="new_checklist">New checklist</string>
+    <string name="settings_title">Settings</string>
+    <string name="empty_all_title">Your quiet space</string>
+    <string name="empty_all_subtitle">Write above to capture a thought in seconds or tap + for a full note.</string>
+    <string name="empty_filter_title">Nothing found</string>
+    <string name="empty_filter_subtitle">No notes match your search.</string>
+
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_oled">OLED Black</string>
+
+    <string name="color_paper">Paper</string>
+    <string name="color_sage">Sage</string>
+    <string name="color_gold">Gold</string>
+    <string name="color_moss">Moss</string>
+    <string name="color_sky">Sky</string>
+    <string name="color_clay">Clay</string>
+
+    <string name="action_pin">Pin to top</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_share">Share</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_save_back">Save and back</string>
+
+    <string name="cd_pinned">Pinned note</string>
+    <string name="cd_note_options">Note options</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="cd_search_notes">Search notes</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_save_quick">Save quick note</string>
+    <string name="cd_convert_to_text">Convert to text note</string>
+    <string name="cd_convert_to_list">Convert to checklist</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_color_selected">%1$s color selected</string>
+
+    <string name="checklist_empty_item">Empty item</string>
+    <string name="checklist_more_count">+%1$d more</string>
+    <string name="checklist_item_hint">List item…</string>
+    <string name="checklist_add_item">Add item</string>
+
+    <string name="editor_title_hint">Title</string>
+    <string name="editor_content_hint">Write freely without pressure…</string>
+    <string name="editor_edited_at">Edited: %1$s</string>
+    <string name="editor_word_singular">%1$d word</string>
+    <string name="editor_word_plural">%1$d words</string>
+    <string name="editor_saving">Saving…</string>
+    <string name="editor_saved">Saved</string>
+
+    <string name="settings_theme_title">Visual theme</string>
+    <string name="settings_theme_subtitle">OLED Black turns off pixels to save battery on older AMOLED screens.</string>
+    <string name="settings_order_title">Order &amp; storage</string>
+    <string name="settings_newest_first">Newest first</string>
+    <string name="settings_newest_sub">Reverse chronological order</string>
+    <string name="settings_oldest_sub">Oldest notes first</string>
+    <string name="settings_storage_count">%1$d saved notes</string>
+    <string name="settings_export_all">Export all notes as text</string>
+
+    <string name="msg_quick_saved">Note saved instantly</string>
+    <string name="msg_note_empty">Note is empty</string>
+    <string name="msg_no_export_notes">No notes to export</string>
+    <string name="msg_deleted">Note deleted</string>
+    <string name="msg_duplicated">Note duplicated</string>
+    <string name="share_chooser_title">Share note</string>
+    <string name="share_default_title">LogitNotes Note</string>
+    <string name="export_header">LogitNotes — Export</string>
+    <string name="copy_suffix">(copy)</string>
+    <string name="copy_default">Copy</string>
+    <string name="time_today">Today, %1$s</string>
+    <string name="time_yesterday">Yesterday, %1$s</string>
+</resources>
